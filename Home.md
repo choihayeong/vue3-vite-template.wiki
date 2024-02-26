@@ -60,3 +60,25 @@ npm run dev
   "source.fixAll.eslint": true 
 }
 ```
+
+
+## vue3 + bootstrap5
+
+bootstrap5 활용법 (보통 vue는 vuetify를 사용함)
+
+```bash
+npm install bootstrap
+```
+
+위 bootstrap 설치 후 `main.js`에 다음과 같이 임포트
+
+```javascript
+import { createApp } from 'vue';
+import App from './App.vue';
+
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'bootstrap/dist/js/bootstrap.js';
+
+createApp(App).mount('#app');
+```
+
